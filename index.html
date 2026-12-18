@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RASDEV | Find Your Dream Home</title>
-  <meta name="description" content="RASDEV property showcase: browse houses, villas, and apartments for sale or rent.">
+  <meta name="description" content="Explore RASDEV sample properties, compare homes, villas, apartments, and land, and contact us through WhatsApp.">
 
   <!-- Menandai bahwa JS aktif, supaya animasi scroll tidak menyembunyikan konten kalau JS gagal -->
   <script>document.documentElement.classList.add('js');</script>
@@ -49,7 +49,7 @@
       <ul class="nav-links" id="nav-menu">
         <li><a href="#home">Home</a></li>
         <li><a href="#properties">Properties</a></li>
-        <li><a href="#services">Services</a></li>
+        <li><a href="#services">Services</a></li><li><a href="#locations">Locations</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
         <li class="nav-cta"><a class="btn btn-gold" href="#properties">Explore Properties</a></li>
@@ -83,6 +83,7 @@
             <option value="sukabumi">Sukabumi</option>
             <option value="bandung">Bandung</option>
             <option value="jakarta-selatan">Jakarta Selatan</option>
+            <option value="bogor">Bogor</option><option value="bali">Bali</option><option value="yogyakarta">Yogyakarta</option>
           </select>
         </div>
         <div class="field">
@@ -91,7 +92,7 @@
             <option value="">All types</option>
             <option value="house">House</option>
             <option value="villa">Villa</option>
-            <option value="apartment">Apartment</option>
+            <option value="apartment">Apartment</option><option value="land">Land</option>
           </select>
         </div>
         <div class="field">
@@ -115,76 +116,100 @@
         <div class="section-head reveal">
           <p class="eyebrow">Our Properties</p>
           <h2>Featured Properties</h2>
-          <p>Discover some of our best properties selected for you.</p>
+          <p>Explore a wider selection of sample homes, villas, apartments, and land.</p>
+          <p class="demo-listing-note">Demo catalog: names, prices, and availability are illustrative, not verified active listings.</p>
         </div>
 
         <div class="results-bar">
-          <span id="results-count" aria-live="polite">Showing 3 properties</span>
+          <span id="results-count" aria-live="polite">Showing 12 sample properties</span>
           <button type="button" class="link-btn" data-reset>Reset filters</button>
         </div>
 
         <div class="property-grid" data-stagger>
-
-          <article class="property-card reveal" data-location="sukabumi" data-type="house" data-status="sale">
-            <div class="property-media">
-              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Modern Minimalist House" loading="lazy">
-              <span class="badge badge-sale">FOR SALE</span>
-            </div>
-            <div class="property-body">
-              <h3>Modern Minimalist House</h3>
-              <p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Sukabumi, Jawa Barat</p>
-              <ul class="property-specs">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>3 Beds</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>2 Baths</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>120 m²</li>
-              </ul>
-              <div class="property-foot">
-                <strong class="price">Rp 850 Jt</strong>
-                <button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="property-card reveal" data-location="bandung" data-type="villa" data-status="sale">
-            <div class="property-media">
-              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Luxury Villa" loading="lazy">
-              <span class="badge badge-sale">FOR SALE</span>
-            </div>
-            <div class="property-body">
-              <h3>Luxury Modern Villa</h3>
-              <p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bandung, Jawa Barat</p>
-              <ul class="property-specs">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>4 Beds</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>3 Baths</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>210 m²</li>
-              </ul>
-              <div class="property-foot">
-                <strong class="price">Rp 1,5 M</strong>
-                <button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="property-card reveal" data-location="jakarta-selatan" data-type="apartment" data-status="rent">
-            <div class="property-media">
-              <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80" alt="Modern Apartment" loading="lazy">
-              <span class="badge badge-rent">FOR RENT</span>
-            </div>
-            <div class="property-body">
-              <h3>Modern City Apartment</h3>
-              <p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Jakarta Selatan</p>
-              <ul class="property-specs">
-                <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>2 Beds</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>2 Baths</li>
-                <li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>85 m²</li>
-              </ul>
-              <div class="property-foot">
-                <strong class="price">Rp 8 Jt <span>/ bln</span></strong>
-                <button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button>
-              </div>
-            </div>
-          </article>
-
+<article class="property-card reveal" data-location="sukabumi" data-type="house" data-status="sale">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Modern Minimalist House — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-sale">FOR SALE</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Modern Minimalist House</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Sukabumi, Jawa Barat</p>
+<p class="property-description">A clean-lined family home with a comfortable layout and a bright living area.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>3 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>2 Baths</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>120 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 850 Jt</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="bandung" data-type="villa" data-status="sale">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Luxury Modern Villa — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-sale">FOR SALE</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Luxury Modern Villa</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bandung, Jawa Barat</p>
+<p class="property-description">A spacious villa concept with open-plan living and a private outdoor area.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>4 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>3 Baths</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>210 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 1,5 M</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="jakarta-selatan" data-type="apartment" data-status="rent">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Modern City Apartment — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-rent">FOR RENT</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Modern City Apartment</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Jakarta Selatan</p>
+<p class="property-description">A city apartment concept close to daily conveniences and business districts.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>2 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>2 Baths</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>85 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 8 Jt / bln</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="bogor" data-type="house" data-status="sale">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1771366260867-7e07094579d7?auto=format&fit=crop&w=900&q=85" alt="Tropical Family Residence — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-sale">FOR SALE</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Tropical Family Residence</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bogor, Jawa Barat</p>
+<p class="property-description">A relaxed family residence concept with greenery and generous shared spaces.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>4 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>3 Baths</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>180 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 1,2 M</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="bandung" data-type="villa" data-status="rent">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1748063578185-3d68121b11ff?auto=format&fit=crop&w=900&q=85" alt="Contemporary Hillside Villa — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-rent">FOR RENT</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Contemporary Hillside Villa</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bandung, Jawa Barat</p>
+<p class="property-description">A contemporary villa concept for a quiet weekend or longer stay.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>3 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>2 Baths</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>160 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 12 Jt / bln</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="sukabumi" data-type="house" data-status="sale">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1766603636562-531bb3e1dda8?auto=format&fit=crop&w=900&q=85" alt="Compact Urban Home — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-sale">FOR SALE</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Compact Urban Home</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Sukabumi, Jawa Barat</p>
+<p class="property-description">A compact home concept with practical spaces for a small family.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>2 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>1 Bath</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>72 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 520 Jt</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="jakarta-selatan" data-type="apartment" data-status="sale">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1744858207706-dd827060504d?auto=format&fit=crop&w=900&q=85" alt="Bright Family Apartment — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-sale">FOR SALE</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Bright Family Apartment</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Jakarta Selatan</p>
+<p class="property-description">A bright apartment concept with an efficient layout and natural light.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>2 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>1 Bath</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>68 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 980 Jt</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="bogor" data-type="house" data-status="rent">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1753911371922-fea40946a1af?auto=format&fit=crop&w=900&q=85" alt="Garden View Residence — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-rent">FOR RENT</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Garden View Residence</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bogor, Jawa Barat</p>
+<p class="property-description">A garden-facing home concept with comfortable indoor-outdoor flow.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>3 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>2 Baths</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>140 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 6 Jt / bln</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="bali" data-type="villa" data-status="rent">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1753911372198-50b1b254ad4d?auto=format&fit=crop&w=900&q=85" alt="Island Retreat Villa — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-rent">FOR RENT</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Island Retreat Villa</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bali</p>
+<p class="property-description">A tropical villa concept with airy interiors and a relaxed atmosphere.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>3 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>3 Baths</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>195 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 18 Jt / bln</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="yogyakarta" data-type="land" data-status="sale">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1776762893024-890728937eab?auto=format&fit=crop&w=900&q=85" alt="Prime Residential Land — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-sale">FOR SALE</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Prime Residential Land</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Yogyakarta</p>
+<p class="property-description">A sample residential land listing for visitors exploring location options.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>—</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>—</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>250 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 650 Jt</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="bandung" data-type="house" data-status="sale">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1771003601843-8959745987e5?auto=format&fit=crop&w=900&q=85" alt="Elegant City Residence — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-sale">FOR SALE</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Elegant City Residence</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bandung, Jawa Barat</p>
+<p class="property-description">A modern residence concept with a simple facade and functional spaces.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>3 Beds</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>2 Baths</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>115 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 990 Jt</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
+<article class="property-card reveal" data-location="bali" data-type="apartment" data-status="rent">
+<div class="property-media"><img src="https://images.unsplash.com/photo-1753911371922-fea40946a1af?auto=format&fit=crop&w=900&q=85" alt="Coastal Apartment Suite — illustrative property photograph from Unsplash" loading="lazy">
+<span class="badge badge-rent">FOR RENT</span><span class="photo-credit">Photo: Unsplash</span></div>
+<div class="property-body"><h3>Coastal Apartment Suite</h3><p class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bali</p>
+<p class="property-description">A compact apartment concept designed for a simple, comfortable stay.</p><ul class="property-specs">
+<li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>1 Bed</li><li><svg class="icon" aria-hidden="true"><use href="#i-bath"/></svg>1 Bath</li><li><svg class="icon" aria-hidden="true"><use href="#i-area"/></svg>52 m²</li></ul>
+<div class="property-foot"><strong class="price">Rp 5,5 Jt / bln</strong><button type="button" class="btn btn-outline btn-sm" data-detail>View Details</button></div></div></article>
         </div>
 
         <div class="empty" id="empty-state" hidden>
@@ -250,6 +275,38 @@
       </div>
     </section>
 
+
+    <section class="section section-alt" id="locations"><div class="container">
+      <div class="section-head reveal"><p class="eyebrow">Explore Areas</p><h2>Popular Locations</h2><p>Browse sample property destinations across several Indonesian regions.</p></div>
+      <div class="location-grid" data-stagger>
+        <a class="location-card reveal" href="#properties" data-location-filter="bandung"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern home in Bandung area" loading="lazy"><span><strong>Bandung</strong><small>West Java</small></span></a>
+        <a class="location-card reveal" href="#properties" data-location-filter="sukabumi"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Modern home in Sukabumi area" loading="lazy"><span><strong>Sukabumi</strong><small>West Java</small></span></a>
+        <a class="location-card reveal" href="#properties" data-location-filter="jakarta-selatan"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Modern apartment interior" loading="lazy"><span><strong>Jakarta Selatan</strong><small>DKI Jakarta</small></span></a>
+        <a class="location-card reveal" href="#properties" data-location-filter="bali"><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=900&q=85" alt="Tropical villa" loading="lazy"><span><strong>Bali</strong><small>Indonesia</small></span></a>
+      </div></div></section>
+    <section class="section" id="how-it-works"><div class="container">
+      <div class="section-head reveal"><p class="eyebrow">Simple Process</p><h2>Finding a Property Made Clearer</h2><p>A simple starting point for exploring a property and asking for more information.</p></div>
+      <div class="steps-grid" data-stagger>
+        <article class="step-card reveal"><span>01</span><h3>Explore Listings</h3><p>Browse the sample catalog and compare property types, locations, and key details.</p></article>
+        <article class="step-card reveal"><span>02</span><h3>Choose a Property</h3><p>Open a listing that matches the type of property you want to learn more about.</p></article>
+        <article class="step-card reveal"><span>03</span><h3>Start a Conversation</h3><p>Send your question through WhatsApp. The message is prepared for you to review.</p></article>
+      </div></div></section>
+    <section class="section section-alt" id="why-rasdev"><div class="container">
+      <div class="section-head reveal"><p class="eyebrow">Why RASDEV</p><h2>Property Information, Without the Clutter</h2><p>RASDEV is a showcase concept focused on making property information easier to scan and compare.</p></div>
+      <div class="benefit-grid" data-stagger>
+        <article class="benefit-card reveal"><span class="benefit-mark">01</span><h3>Clear Details</h3><p>Key property information is grouped together so visitors can compare listings more easily.</p></article>
+        <article class="benefit-card reveal"><span class="benefit-mark">02</span><h3>Useful Filters</h3><p>Filter sample listings by location, property type, and whether the listing is for sale or rent.</p></article>
+        <article class="benefit-card reveal"><span class="benefit-mark">03</span><h3>Direct Contact</h3><p>Ask a question through WhatsApp or visit the linked social profiles.</p></article>
+      </div></div></section>
+    <section class="section" id="faq"><div class="container faq-layout">
+      <div class="section-head reveal"><p class="eyebrow">FAQ</p><h2>Frequently Asked Questions</h2><p>Helpful notes about this RASDEV demonstration website.</p></div>
+      <div class="faq-list reveal">
+        <details><summary>Are these real properties currently available?</summary><p>No. This is a demonstration catalog. Property names, prices, and availability are sample information and have not been verified.</p></details>
+        <details><summary>Where do the property photos come from?</summary><p>The sample property images are photographic images hosted by Unsplash. They illustrate the property categories and are not proof of a specific listing.</p></details>
+        <details><summary>How can I ask a question?</summary><p>Use the contact form or WhatsApp button. The form prepares a WhatsApp message that you can review and send yourself.</p></details>
+        <details><summary>Can I filter the listings?</summary><p>Yes. Use the location, property type, and listing status filters above the catalog.</p></details>
+      </div></div></section>
+
     <!-- ================= CONTACT ================= -->
     <section class="section section-alt" id="contact">
       <div class="container">
@@ -263,29 +320,13 @@
           <div class="card contact-info reveal">
             <h3>Contact information</h3>
             <ul class="info-list">
-              <li>
-                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
-                <div><span class="info-label">Address</span><span class="placeholder">Your address here</span></div>
-              </li>
-              <li>
-                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-                <div><span class="info-label">Phone</span><span class="placeholder">Your phone number here</span></div>
-              </li>
-              <li>
-                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
-                <div><span class="info-label">Email</span><span class="placeholder">Your email here</span></div>
-              </li>
+              <li><span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><div><span class="info-label">WhatsApp</span><a href="https://wa.me/6285759547987" target="_blank" rel="noopener">+62 857-5954-7987</a></div></li>
+              <li><span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><div><span class="info-label">Instagram</span><a href="https://www.instagram.com/rasyudo_web_developer/" target="_blank" rel="noopener">@rasyudo_web_developer</a></div></li>
+              <li><span class="info-icon"><span aria-hidden="true">♪</span></span><div><span class="info-label">TikTok</span><a href="https://www.tiktok.com/@rasyudo_web_developer" target="_blank" rel="noopener">@rasyudo_web_developer</a></div></li>
+              <li><span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span><div><span class="info-label">GitHub</span><a href="https://github.com/rasyudokw-tech" target="_blank" rel="noopener">github.com/rasyudokw-tech</a></div></li>
             </ul>
-
-            <!--
-              WhatsApp: isi nomor di data-number dengan format internasional tanpa tanda + (contoh: 62812xxxxxxx).
-              Selama kosong, tombol hanya menampilkan catatan bahwa nomor belum diatur.
-            -->
-            <a class="btn btn-wa" id="wa-button" href="#contact" target="_blank" rel="noopener" data-number="">
-              <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
-              Chat on WhatsApp
-            </a>
-            <p class="wa-note" id="wa-note" hidden>WhatsApp number is not set yet (demo).</p>
+            <a class="btn btn-wa" id="wa-button" href="https://wa.me/6285759547987" target="_blank" rel="noopener" data-number="6285759547987"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Chat on WhatsApp</a>
+            <p class="wa-note" id="wa-note">Your message will open in WhatsApp.</p>
           </div>
 
           <form class="card contact-form reveal" id="contact-form">
@@ -298,7 +339,7 @@
               </div>
               <div class="field">
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
               </div>
             </div>
 
@@ -313,7 +354,7 @@
             </div>
 
             <button type="submit" class="btn btn-gold btn-block">Send Message</button>
-            <p class="form-note">Demo form: messages are not sent anywhere yet.</p>
+            <p class="form-note">Submitting opens WhatsApp with your message ready to review and send.</p>
             <p class="form-status" id="form-status" role="status" hidden></p>
           </form>
         </div>
@@ -338,18 +379,19 @@
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#properties">Properties</a></li>
-          <li><a href="#services">Services</a></li>
+          <li><a href="#services">Services</a></li><li><a href="#locations">Locations</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
       <div class="footer-notice">
+        <div class="footer-socials"><a href="https://www.instagram.com/rasyudo_web_developer/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@rasyudo_web_developer" target="_blank" rel="noopener">TikTok</a><a href="https://github.com/rasyudokw-tech" target="_blank" rel="noopener">GitHub</a></div>
         <div class="demo-notice">
           <strong>⚠️ Peringatan</strong>
-          <p>Ini hanya website contoh, bukan asli.</p>
+          <p>RASDEV is a property showcase demo. Listings and prices are illustrative.</p>
         </div>
-        <a class="btn btn-ghost btn-sm" href="https://rasyudokw-tech.github.io/RASWEB/">← Kembali</a>
+        <a class="btn btn-ghost btn-sm" href="https://rasweb.my.id/">← Kembali</a>
       </div>
     </div>
 
